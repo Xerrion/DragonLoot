@@ -12,6 +12,14 @@
 * Replace the history clear icon with localized "Clear" text to distinguish it from Close.
 * Fix missing loot windows on WoW Forever by recognizing `WOW_PROJECT_CAMELOT` (18) and loading Mainline loot, roll, and history listeners; also harden loot-event isolation and Blizzard-frame suppression ([#205](https://github.com/Xerrion/DragonLoot/issues/205)).
 
+## 0.21.4 (2026-12-02)
+
+<!-- Release notes generated using configuration in .github/release.yml at master -->
+
+
+
+**Full Changelog**: https://github.com/Xerrion/DragonLoot/compare/0.21.3...0.21.4
+
 ## 0.21.3 (2026-11-18)
 
 <!-- Release notes generated using configuration in .github/release.yml at master -->
